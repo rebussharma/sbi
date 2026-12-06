@@ -1,8 +1,12 @@
 # AI usage
 
 ## Tools used
+- Claude for VS Code
 
 ## What I delegated
+- Review codes I wrote
+- Critique designs, decision and architecture
+- Code skeleton/scaffold for some files
 
 ## Where the tool was wrong (at least two)
 <!-- What it produced, how you caught it, what you changed. -->
