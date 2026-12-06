@@ -30,13 +30,13 @@ queries. Budget: ~5 hours total. Judgement is graded not polished product
 
 ## Architecture (src/fabric/)
 - Following a basic data pipeline architecture: Extract, Transform, Load
-- `extract/extract.py`: reads raw files into plain dicts. No logic.
-- `transform/normalize.py`: name cleaning (legal suffixes, punctuation, case),
+- `extract.py`: reads raw files into plain dicts. No logic.
+- `normalize.py`: name cleaning (legal suffixes, punctuation, case),
   domain extraction, a free-mail domain blocklist, acronym helpers.
-- `transform/transform.py`: `resolve(record, index) -> Match(account_id|None, method,
+- `transform.py`: `resolve(record, index) -> Match(account_id|None, method,
   confidence, notes, candidates)`. Pure function, no graph mutation.
   Build a blocking index once (by domain, by normalized name token).
-- `load/graph.py`: node types Account, Opportunity, Call, Ticket, Contract, Person.
+- `graph.py`: node types Account, Opportunity, Call, Ticket, Contract, Person.
   Typed edges (HAS_OPP, ABOUT_ACCOUNT, PARTICIPATED_IN, REQUESTED, ...).
   Resolution evidence (method, confidence, notes) is stored ON the edge.
   `ingest(record)` detects the source type, resolves against the existing

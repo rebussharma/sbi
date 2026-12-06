@@ -1,5 +1,9 @@
+PYTHON ?= python3
+
+.PHONY: run test
+
 run:
-	PYTHONPATH=src python -m fabric
+	PYTHONPATH=src $(PYTHON) -m fabric
 
 test:
-	PYTHONPATH=src python -m pytest tests -q
+	PYTHONPATH=src $(PYTHON) -m pytest tests -q
