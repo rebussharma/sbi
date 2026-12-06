@@ -1,0 +1,147 @@
+[
+  {
+    "call_id": "GONG-9001",
+    "title": "NWL <> SBI quarterly business review",
+    "account_free_text": "NWL",
+    "date": "2026-08-12",
+    "duration_min": 47,
+    "participants": [
+      {"name": "Dana Reyes", "email": "dana.reyes@sbigrowth.com"},
+      {"name": "Curtis Fane", "email": "curtis.fane@northwindlogistics.com", "title": "VP Operations"}
+    ],
+    "snippets": [
+      {"speaker": "Curtis Fane", "text": "If the routing module holds up through peak season we would look at rolling it to the other two distribution centers next year."},
+      {"speaker": "Dana Reyes", "text": "I can put together the expansion pricing for those two sites."}
+    ]
+  },
+  {
+    "call_id": "GONG-9002",
+    "title": "Northwind / SBI - EU rollout planning",
+    "account_free_text": "Northwind",
+    "date": "2026-08-19",
+    "duration_min": 32,
+    "participants": [
+      {"name": "Pia Lund", "email": "pia.lund@sbigrowth.com"},
+      {"name": "Joris Vermeer", "email": "j.vermeer@northwind-eu.com", "title": "Director, Logistics"}
+    ],
+    "snippets": [
+      {"speaker": "Joris Vermeer", "text": "Honestly the integration has been painful. We have had two outages in the Rotterdam site this month and nobody has closed the loop with us."},
+      {"speaker": "Pia Lund", "text": "Let me escalate that internally today."}
+    ]
+  },
+  {
+    "call_id": "GONG-9003",
+    "title": "Acme Corp - renewal working session",
+    "account_free_text": "Acme Corp",
+    "date": "2026-09-03",
+    "duration_min": 55,
+    "participants": [
+      {"name": "Dana Reyes", "email": "dana.reyes@sbigrowth.com"},
+      {"name": "Priya Raman", "email": "praman@acme.com", "title": "CIO"}
+    ],
+    "snippets": [
+      {"speaker": "Priya Raman", "text": "Procurement is asking why we are paying enterprise rates when half the seats went unused last quarter."},
+      {"speaker": "Priya Raman", "text": "We are also evaluating one other vendor before we commit to a multi-year."}
+    ]
+  },
+  {
+    "call_id": "GONG-9004",
+    "title": "Vertex - tier 2 upsell discussion",
+    "account_free_text": "Vertex",
+    "date": "2026-08-27",
+    "duration_min": 28,
+    "participants": [
+      {"name": "Pia Lund", "email": "pia.lund@sbigrowth.com"},
+      {"name": "Camille Rousseau", "email": "c.rousseau@vertex-analytica.fr", "title": "Head of Data"}
+    ],
+    "snippets": [
+      {"speaker": "Camille Rousseau", "text": "We would need the French data residency option before we can add any more workloads."}
+    ]
+  },
+  {
+    "call_id": "GONG-9005",
+    "title": "Vertex Analytics - expansion scoping",
+    "account_free_text": "Vertex Analytics",
+    "date": "2026-09-08",
+    "duration_min": 41,
+    "participants": [
+      {"name": "Jide Okafor", "email": "j.okafor@sbigrowth.com"},
+      {"name": "Tom Schafer", "email": "tschafer@vertexanalytics.io", "title": "VP Engineering"}
+    ],
+    "snippets": [
+      {"speaker": "Tom Schafer", "text": "Assuming the pilot numbers hold we want to move the whole analytics org onto tier 2 in Q1."}
+    ]
+  },
+  {
+    "call_id": "GONG-9006",
+    "title": "Pemberton and Sons - new region intro",
+    "account_free_text": "Pemberton and Sons Mfg",
+    "date": "2026-09-02",
+    "duration_min": 36,
+    "participants": [
+      {"name": "Jide Okafor", "email": "j.okafor@sbigrowth.com"},
+      {"name": "Ruth Pemberton", "email": "ruth.pemberton1954@gmail.com", "title": "COO"}
+    ],
+    "snippets": [
+      {"speaker": "Ruth Pemberton", "text": "The Kentucky plant would be the natural next site if the first one proves out."}
+    ]
+  },
+  {
+    "call_id": "GONG-9007",
+    "title": "Halcyon Health - analytics module deep dive",
+    "account_free_text": "Halcyon Health Systems",
+    "date": "2026-08-25",
+    "duration_min": 62,
+    "participants": [
+      {"name": "Maeve Brennan", "email": "m.brennan@sbigrowth.com"},
+      {"name": "Dr. Alan Whitcombe", "email": "awhitcombe@halcyonhealth.org", "title": "CMIO"}
+    ],
+    "snippets": [
+      {"speaker": "Dr. Alan Whitcombe", "text": "If we can prove the readmission model on two service lines, the board has budget to extend it system-wide."},
+      {"speaker": "Maeve Brennan", "text": "Noted - I will scope the system-wide expansion."}
+    ]
+  },
+  {
+    "call_id": "GONG-9008",
+    "title": "Kestrel - APAC seats",
+    "account_free_text": "Kestrel Semi",
+    "date": "2026-07-30",
+    "duration_min": 39,
+    "participants": [
+      {"name": "Jide Okafor", "email": "j.okafor@sbigrowth.com"},
+      {"name": "Wei Chen", "email": "wei.chen@kestrel-semi.com", "title": "Director IT"}
+    ],
+    "snippets": [
+      {"speaker": "Wei Chen", "text": "We want another 400 seats across Taipei and Penang before the fiscal close."},
+      {"speaker": "Wei Chen", "text": "But the SSO issue from June is still open and my security team is not happy."}
+    ]
+  },
+  {
+    "call_id": "GONG-9009",
+    "title": "Summit Ridge Partners - intro call",
+    "account_free_text": "Summit Ridge Partners",
+    "date": "2026-09-09",
+    "duration_min": 22,
+    "participants": [
+      {"name": "Dana Reyes", "email": "dana.reyes@sbigrowth.com"},
+      {"name": "Elena Marsh", "email": "emarsh@summitridgepartners.com", "title": "Partner"}
+    ],
+    "snippets": [
+      {"speaker": "Elena Marsh", "text": "We are early - just trying to understand what the platform does."}
+    ]
+  },
+  {
+    "call_id": "GONG-9010",
+    "title": "Siltstone renewal risk review",
+    "account_free_text": "Siltstone",
+    "date": "2026-09-05",
+    "duration_min": 44,
+    "participants": [
+      {"name": "Maeve Brennan", "email": "m.brennan@sbigrowth.com"},
+      {"name": "Hal Duggan", "email": "hduggan@siltstone.energy", "title": "SVP Operations"}
+    ],
+    "snippets": [
+      {"speaker": "Hal Duggan", "text": "Our exec sponsor left in July and the new CIO has asked us to justify every SaaS line item."}
+    ]
+  }
+]

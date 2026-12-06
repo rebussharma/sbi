@@ -1,0 +1,14 @@
+[
+  {"ticket_id": "ZD-33101", "org_name": "Northwind Freight", "requester_email": "ops.desk@northwind-eu.com", "subject": "Rotterdam site outage - routing service unreachable", "priority": "P1", "status": "open", "created": "2026-08-14", "updated": "2026-09-11"},
+  {"ticket_id": "ZD-33102", "org_name": "Northwind Freight", "requester_email": "j.vermeer@northwind-eu.com", "subject": "Second outage this month - need RCA", "priority": "P1", "status": "open", "created": "2026-08-28", "updated": "2026-09-10"},
+  {"ticket_id": "ZD-33103", "org_name": "Northwind Logistics", "requester_email": "curtis.fane@northwindlogistics.com", "subject": "Routing module - export format question", "priority": "P3", "status": "solved", "created": "2026-07-22", "updated": "2026-07-25"},
+  {"ticket_id": "ZD-33104", "org_name": "Kestrel Semiconductor", "requester_email": "it.helpdesk@kestrel-semi.com", "subject": "SAML SSO assertion failing for Taipei domain", "priority": "P1", "status": "open", "created": "2026-06-19", "updated": "2026-09-09"},
+  {"ticket_id": "ZD-33105", "org_name": "Kestrel Semi", "requester_email": "wei.chen@kestrel-semi.com", "subject": "Escalating SSO - blocking our rollout", "priority": "P1", "status": "pending", "created": "2026-08-03", "updated": "2026-09-08"},
+  {"ticket_id": "ZD-33106", "org_name": "Halcyon Health", "requester_email": "it@halcyonhealth.org", "subject": "Scheduled report delivery delayed", "priority": "P2", "status": "open", "created": "2026-09-01", "updated": "2026-09-06"},
+  {"ticket_id": "ZD-33107", "org_name": "Acme", "requester_email": "helpdesk@acme.com", "subject": "License seat reconciliation report request", "priority": "P3", "status": "open", "created": "2026-08-18", "updated": "2026-08-20"},
+  {"ticket_id": "ZD-33108", "org_name": "Pemberton & Sons", "requester_email": "ruth.pemberton1954@gmail.com", "subject": "Cannot log in after password reset", "priority": "P2", "status": "solved", "created": "2026-08-30", "updated": "2026-09-01"},
+  {"ticket_id": "ZD-33109", "org_name": "Vertex", "requester_email": "tschafer@vertexanalytics.io", "subject": "API rate limit hit during pilot load test", "priority": "P2", "status": "open", "created": "2026-09-07", "updated": "2026-09-12"},
+  {"ticket_id": "ZD-33110", "org_name": "Vertex Analytica", "requester_email": "support@vertex-analytica.fr", "subject": "Data residency documentation request", "priority": "P3", "status": "open", "created": "2026-08-26", "updated": "2026-08-27"},
+  {"ticket_id": "ZD-33111", "org_name": "Siltstone Energy", "requester_email": "hduggan@siltstone.energy", "subject": "Usage report for CIO review", "priority": "P2", "status": "open", "created": "2026-09-08", "updated": "2026-09-12"},
+  {"ticket_id": "ZD-33112", "org_name": "Marlowe FS", "requester_email": "platform.team@marlowefs.com", "subject": "Batch job timeout in nightly sync", "priority": "P1", "status": "solved", "created": "2026-07-11", "updated": "2026-07-14"}
+]

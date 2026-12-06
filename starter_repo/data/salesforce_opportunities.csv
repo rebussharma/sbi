@@ -1,0 +1,9 @@
+opp_id,account_id,opp_name,stage,amount_usd,close_date,type,created_date
+OPP-5501,ACC-1001,Northwind - Platform Expansion FY27,Negotiate,540000,2026-11-20,Expansion,2026-07-02
+OPP-5502,ACC-1003,ACME - Renewal FY27,Propose,2100000,2026-12-31,Renewal,2026-06-15
+OPP-5503,ACC-1006,Halcyon - Analytics Module,Discover,275000,2027-01-15,Expansion,2026-08-21
+OPP-5504,ACC-1010,Kestrel - APAC Seat Expansion,Negotiate,890000,2026-10-30,Expansion,2026-06-28
+OPP-5505,ACC-1012,Marlowe - Renewal FY27,Closed Won,4100000,2026-08-29,Renewal,2026-05-10
+OPP-5506,ACC-1004,Vertex - Upsell Tier 2,Qualify,120000,2026-12-05,Expansion,2026-08-30
+OPP-5507,ACC-1008,Siltstone - Renewal FY27,Propose,1780000,2026-11-01,Renewal,2026-07-14
+OPP-5508,ACC-1007,Pemberton - New Region,Discover,95000,2027-02-28,Expansion,2026-09-02

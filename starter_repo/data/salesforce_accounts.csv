@@ -1,0 +1,13 @@
+account_id,account_name,website,segment,owner_email,arr_usd,region
+ACC-1001,"Northwind Logistics, Inc.",www.northwindlogistics.com,Enterprise,dana.reyes@sbigrowth.com,1450000,NAM
+ACC-1002,Northwind Freight EU B.V.,northwind-eu.com,Enterprise,pia.lund@sbigrowth.com,380000,EMEA
+ACC-1003,ACME Corporation,acme.com,Enterprise,dana.reyes@sbigrowth.com,2100000,NAM
+ACC-1004,Vertex Analytics,vertexanalytics.io,Mid-Market,j.okafor@sbigrowth.com,410000,NAM
+ACC-1005,Vertex Analytica SA,vertex-analytica.fr,Mid-Market,pia.lund@sbigrowth.com,190000,EMEA
+ACC-1006,Halcyon Health Systems,halcyonhealth.org,Enterprise,m.brennan@sbigrowth.com,3300000,NAM
+ACC-1007,Pemberton & Sons Manufacturing,pembertonmfg.com,Mid-Market,j.okafor@sbigrowth.com,265000,NAM
+ACC-1008,Siltstone Energy Partners,siltstone.energy,Enterprise,m.brennan@sbigrowth.com,1780000,NAM
+ACC-1009,BlueSpruce Retail Group,bluespruce.retail,Mid-Market,dana.reyes@sbigrowth.com,320000,NAM
+ACC-1010,Kestrel Semiconductor,kestrel-semi.com,Enterprise,j.okafor@sbigrowth.com,2650000,APAC
+ACC-1011,Orinoco Freight Holdings,orinocofreight.com,Mid-Market,pia.lund@sbigrowth.com,145000,LATAM
+ACC-1012,Marlowe Financial Services,marlowefs.com,Enterprise,m.brennan@sbigrowth.com,4100000,NAM
