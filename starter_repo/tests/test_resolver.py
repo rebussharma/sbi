@@ -64,3 +64,26 @@ def test_two_customer_domains_on_one_call_is_a_conflict(lookup):
     match = resolve("gong", call, lookup)
     assert match["account_id"] is None
     assert match["method"] == "domain_conflict"
+
+
+def test_contract_northwind_europe_links_to_eu_account_at_low_confidence(data, lookup):
+    # CTR-7002 "Northwind Freight Europe B.V.": no emails, names only. Scores ACC-1002 0.50,
+    # ACC-1001 0.25 (gap 0.25 >= MARGIN 0.2). See DECISIONS.md: linked at 0.6, listed in Q3,
+    # no "Europe = EU" synonym. This test fails if MARGIN/threshold or a synonym changes that.
+    contract = find(data["contracts"], "doc_id", "CTR-7002")
+    match = resolve("contract", contract, lookup)
+    assert match["account_id"] == "ACC-1002"
+    assert match["account_id"] != "ACC-1001"
+    assert match["method"] == "name_partial"
+    assert match["confidence"] == 0.6
+
+
+def test_contract_parent_holdings_entity_current_decision(data, lookup):
+    # CTR-7001 legal name "Northwind Logistics Holdings LLC" (parent entity), dba
+    # "Northwind Logistics". The dba matches ACC-1001 exactly, so it links at 0.8.
+    # Locks in the current decision; change this test if you decide to lower it.
+    contract = find(data["contracts"], "doc_id", "CTR-7001")
+    match = resolve("contract", contract, lookup)
+    assert match["account_id"] == "ACC-1001"
+    assert match["method"] == "name_exact"
+    assert match["confidence"] == 0.8

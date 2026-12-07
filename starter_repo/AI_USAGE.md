@@ -21,3 +21,5 @@
     - But these are two different companies and should NOT match
 - AI assumed an empty contract auto_renew box meant 'no'.
     - It could mean either, so should be 'unknown'
+- While testing the example, AI ran git checkout -- output, which restored the stale output/resolutions.
+    - Agent was asked to review `grammar and formattigns` not create a branch

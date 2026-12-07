@@ -33,7 +33,7 @@ queries. Budget: ~5 hours total. Judgement is graded not polished product
 - `extract.py`: reads raw files into plain dicts. No logic.
 - `normalize.py`: name cleaning (legal suffixes, punctuation, case),
   domain extraction, a free-mail domain blocklist.
-- `transform.py`: `resolve(record, index) -> Match(account_id|None, method,
+- `resolver.py`: `resolve(record, index) -> Match(account_id|None, method,
   confidence, notes, candidates)`. Pure function, no graph mutation.
   Build a blocking index once (by domain, by normalized name token).
 - `graph.py`: node types Account, Opportunity, Call, Ticket, Contract, Person.
@@ -68,9 +68,18 @@ unresolved, and write the conflict into `notes`.
 3. Unresolved/low-confidence records: why, and what evidence would fix each.
 Every claim in answers.md cites account IDs and record IDs.
 
-## Tests (tests/test_transformer.py)
+## Tests (tests/, run with `make test`)
 At minimum: one true match, one true non-match, one hard case (explained in
 DECISIONS.md), and one test that `ingest()` adds a record without rebuilding.
+- `test_resolver.py`: true match (GONG-9004), true non-match (GONG-9009),
+  hard cases (Vertex + free-mail ambiguity, CTR-7002 Northwind Europe,
+  CTR-7001 Holdings parent), internal domain ignored, domain conflict.
+- `test_graph.py`: `ingest()` adds without rebuilding, re-send updates not
+  duplicates, a new account resolves a previously unresolved record.
+- `test_answers.py`: Q1 ranking/exclusions, Q2 notice-date math and window,
+  `contract_status` with unknown auto_renew, Q3 membership.
+- `test_normalize.py`: edge cases for email/website domains, free-mail,
+  company-name cleaning, Jaccard.
 
 ## Docs I own (you draft, I edit)
 README (hours at top, how to run, next steps), DECISIONS.md, DESIGN.md
