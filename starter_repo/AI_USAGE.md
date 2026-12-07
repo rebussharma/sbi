@@ -11,3 +11,5 @@
 
 ## Where the tool was wrong (at least two)
 <!-- What it produced, how you caught it, what you changed. -->
+- AI suggested "Vertex Analytics" and "Vertex Analytica" is a nearly identical name and should score higly
+    - But these are two different companies and should NOT match
