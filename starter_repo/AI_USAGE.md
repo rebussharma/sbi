@@ -7,6 +7,7 @@
 - Review codes I wrote
 - Critique designs, decision and architecture
 - Code skeleton/scaffold for some files
+- AI helped me find the name match term "jaccard similarity"
 
 ## Where the tool was wrong (at least two)
 <!-- What it produced, how you caught it, what you changed. -->

@@ -18,7 +18,8 @@
 
 - Domain beats name as names may collide but domains don't
 - .2 margin is important as it stops the tansformer from guessiing  when two accounts are almost same score
-
+- Parent entity legal suffixes are kept. Example holdings
+    - Dropping them would make it seem like parent company and a sub is the same
 
 ## Hard cases
 <!-- At least one case you found hard, how you handled it, and the test that covers it. -->

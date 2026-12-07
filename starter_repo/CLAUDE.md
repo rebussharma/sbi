@@ -32,7 +32,7 @@ queries. Budget: ~5 hours total. Judgement is graded not polished product
 - Following a basic data pipeline architecture: Extract, Transform, Load
 - `extract.py`: reads raw files into plain dicts. No logic.
 - `normalize.py`: name cleaning (legal suffixes, punctuation, case),
-  domain extraction, a free-mail domain blocklist, acronym helpers.
+  domain extraction, a free-mail domain blocklist.
 - `transform.py`: `resolve(record, index) -> Match(account_id|None, method,
   confidence, notes, candidates)`. Pure function, no graph mutation.
   Build a blocking index once (by domain, by normalized name token).
