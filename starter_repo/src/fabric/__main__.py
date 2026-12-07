@@ -8,6 +8,7 @@ from datetime import date
 from pathlib import Path
 
 from . import TODAY, build
+from .answers import write_answers
 from .resolver import write_resolution_csv, OUTPUT_DIR
 
 
@@ -46,10 +47,12 @@ def main():
     out.mkdir(parents=True, exist_ok=True)   # clean machine: output/ may not exist
     rows = resolution_rows(G)
     write_resolution_csv(rows, out / "resolution.csv")
+    answers_path = write_answers(G, args.today, out / "answers.md")
 
     # short summary so `make run` shows something useful
     print(f"graph: {G.number_of_nodes()} nodes, {G.number_of_edges()} edges (as of {args.today})")
     print(f"wrote {len(rows)} rows to {out / 'resolution.csv'}")
+    print(f"wrote {answers_path}")
     for method, n in Counter(r["method"] for r in rows).most_common():
         print(f"  {method:16} {n}")
 
